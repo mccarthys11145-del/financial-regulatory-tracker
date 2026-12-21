@@ -17,6 +17,10 @@ The reporting date is mandatory. Use the actual review date when generating a la
 
 Use `--force` to replace an existing report. An output path cannot replace the input CSV. Exit code `0` means success and `2` means an input or output error. Reports and command output use UTF-8. The tool runs locally without network calls, notifications, or automated legal-status changes. See the generated [sample review](sample-review.md).
 
+## A worked example
+
+[Two trades, one settlement date](examples/settlement) reconstructs the May 2024 move to T+1. Use the four fictional trades to see how a program can pass two checks without counting a single business day. The example has its own one-row CSV and does not change the five-record sample.
+
 ## Sample scope
 
 The five records are selected historical developments whose primary materials were reviewed on September 12, 2026: the 2024 *CFPB v. CFSA*, *Jarkesy*, and *Loper Bright* decisions; the 2026 *Slaughter* decision; and the 2026 *Cook* interim order. The collection is not a complete regulatory feed.
